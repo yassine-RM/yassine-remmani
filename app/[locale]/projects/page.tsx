@@ -2,8 +2,9 @@ import { Metadata } from 'next'
 import { buildMetadata, canonicalUrl } from '@/lib/seo'
 import { projects } from '@/lib/constants'
 import { SeoJsonLd } from '@/components/seo/SeoJsonLd'
-import { graph, webPageNodes, projectsItemListNode } from '@/lib/seo-schema'
+import { faqNode, graph, webPageNodes, projectsItemListNode } from '@/lib/seo-schema'
 import { ProjectCard } from '@/components/cards/ProjectCard'
+import { Faq } from '@/components/sections/Faq'
 import { getTranslations } from '@/lib/translations'
 import type { Locale } from '@/lib/i18n'
 
@@ -43,7 +44,8 @@ export default async function ProjectsPage({ params }: PageProps) {
               { name: t.nav.projects, url: canonicalUrl(pathname) },
             ],
           }),
-          projectsItemListNode(t.data.projects, locale as Locale, t.projectsPage.h1)
+          projectsItemListNode(t.data.projects, locale as Locale, t.projectsPage.h1),
+          faqNode({ pageUrl: canonicalUrl(pathname), locale: locale as Locale, questions: t.projectsPage.faq })
         )}
       />
       <section className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
@@ -51,11 +53,14 @@ export default async function ProjectsPage({ params }: PageProps) {
         <p className="text-[var(--foreground-muted)] mb-12 max-w-2xl">
           {t.projectsPage.intro}
         </p>
+        {/* The cards are h3s; this keeps the outline from jumping h1 → h3. */}
+        <h2 className="sr-only">{t.nav.projects}</h2>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
             <ProjectCard key={project.slug} project={project} locale={locale as Locale} />
           ))}
         </div>
+        <Faq title={t.projectsPage.faqTitle} items={t.projectsPage.faq} />
       </section>
     </>
   )

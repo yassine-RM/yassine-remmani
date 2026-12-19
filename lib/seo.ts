@@ -29,8 +29,10 @@ import { locales, type Locale } from './i18n'
  * `www.remmani.dev` was not attached to the Vercel project at all, so it had
  * no certificate and failed its TLS handshake outright — and because the whole
  * `.dev` TLD is HSTS-preloaded, a browser offers no way past that. It was
- * added on 2026-10-11 as a permanent redirect to the apex, which is the right
- * shape: one host serves, the other folds into it.
+ * added on 2026-10-11 as a redirect to the apex, which is the right shape: one
+ * host serves, the other folds into it. Measured 2026-12-19 it answers **307
+ * (temporary)**, not 308 — switch it to a permanent redirect in Vercel →
+ * Domains so search engines treat the fold as final.
  *
  * ## A measurement that was wrong, kept here on purpose
  *

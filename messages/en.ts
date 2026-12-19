@@ -15,32 +15,32 @@ export const en = {
   },
   seo: {
     home: {
-      title: 'Yassine Remmani — Senior Full-Stack Developer & Software Engineer',
-      description: 'Yassine Remmani is a Senior Full-Stack Developer and software engineer in Casablanca, Morocco, building production platforms with Java, Spring Boot, Laravel, Next.js and PostgreSQL.',
+      title: 'Yassine Remmani — Senior Full-Stack & Laravel Developer',
+      description: 'Senior full-stack developer in Casablanca, Morocco: Laravel and Spring Boot backends, Next.js frontends, PostgreSQL, Docker and AWS. 6+ years in production.',
     },
     about: {
       title: 'About Yassine Remmani — Senior Full-Stack Developer',
-      description: 'About Yassine Remmani: software engineer in Casablanca, Morocco with 6+ years building Spring Boot APIs, Next.js frontends, Kafka pipelines and AI integrations for multi-tenant platforms.',
+      description: 'About Yassine Remmani: software engineer in Casablanca, Morocco, with 6+ years building Laravel and Spring Boot backends, Next.js frontends and multi-tenant SaaS.',
     },
     experience: {
       title: 'Yassine Remmani — Software Engineering Experience & Education',
-      description: 'Professional experience of Yassine Remmani, Senior Full-Stack Developer at Auto Dealers Digital since 2019: Spring Boot APIs, Kafka event pipelines, Next.js tools, PostgreSQL and Docker.',
+      description: 'Experience of Yassine Remmani, Senior Full-Stack Developer at Auto Dealers Digital since 2019: Spring Boot APIs, Kafka pipelines, PostgreSQL, Next.js and Docker.',
     },
     projects: {
       title: 'Yassine Remmani — Software Engineering Projects & Case Studies',
-      description: 'Case studies by Yassine Remmani: SalonSync, a SaaS for barbershops and salons; TravelOS; an automotive platform powering 4,000+ dealer sites; and a multi-tenant classified ads backend.',
+      description: 'Case studies by Yassine Remmani: SalonSync, a live Laravel + Next.js SaaS; an automotive platform behind 4,000+ dealer sites; a multi-tenant classifieds backend; TravelOS.',
     },
     resume: {
       title: 'Yassine Remmani — Senior Full-Stack Developer Resume',
-      description: 'Resume of Yassine Remmani, Senior Full-Stack Developer based in Casablanca, specializing in Java, Spring Boot, React, Next.js, Docker, CI/CD, PostgreSQL, and scalable web platforms.',
+      description: 'Resume of Yassine Remmani, Senior Full-Stack Developer in Casablanca: Laravel, PHP, Java, Spring Boot, React, Next.js, PostgreSQL, Docker, AWS and CI/CD.',
     },
     skills: {
-      title: 'Yassine Remmani — Technical Skills: Java, Spring Boot, Next.js & AI',
-      description: 'Technical skills of Yassine Remmani: Java, Spring Boot, Kafka and REST APIs on the backend; React, Next.js and TypeScript on the frontend; PostgreSQL, Redis, Docker, AWS and AI integration.',
+      title: 'Yassine Remmani — Skills: Laravel, Spring Boot, Next.js & AWS',
+      description: 'Technical skills of Yassine Remmani: PHP/Laravel and Java/Spring Boot backends, React and Next.js in TypeScript, PostgreSQL, Redis, Kafka, Docker, AWS and CI/CD.',
     },
     contact: {
       title: 'Contact Yassine Remmani — Senior Full-Stack Developer',
-      description: 'Get in touch with Yassine Remmani, Senior Full-Stack Developer in Casablanca, Morocco. Open to senior full-stack, backend and platform engineering roles. Email, LinkedIn, GitHub.',
+      description: 'Contact Yassine Remmani, Senior Full-Stack Developer in Casablanca, Morocco. Open to remote full-stack and backend roles, and to Laravel and SaaS projects.',
     },
     caseStudySuffix: 'Case Study by Yassine Remmani',
     salonsyncTitle: 'SalonSync — SaaS Platform for Barbershops & Salons | Yassine Remmani',
@@ -207,7 +207,7 @@ export const en = {
       },
       {
         question: 'Is Yassine Remmani available for remote work?',
-        answer: 'Yes. He is based in Casablanca, Morocco, and open to remote roles as well as relocation. The current focus is senior full-stack positions built on Spring Boot and Next.js, and teams putting AI into a product rather than bolting it on afterwards.',
+        answer: 'Yes. He is based in Casablanca, Morocco, and open to remote roles and relocation, as well as SaaS and backend projects for clients. The focus is senior full-stack and backend work: Laravel or Spring Boot APIs, Next.js frontends and multi-tenant SaaS products.',
       },
       {
         question: 'How much experience does Yassine Remmani have?',
@@ -215,7 +215,7 @@ export const en = {
       },
       {
         question: 'What kind of work is Yassine Remmani looking for?',
-        answer: 'Senior full-stack roles, Spring Boot and Next.js in particular, and teams building AI into their products. The interest is in platforms rather than isolated features: system design, multi-tenancy, event-driven workflows, and the parts of a codebase that have to survive years of change.',
+        answer: 'Senior full-stack and backend roles with Laravel or Spring Boot and Next.js, often remote, plus SaaS and API projects for technical founders. The interest is in platforms rather than isolated features: system design, multi-tenancy, event-driven workflows, and the parts of a codebase that have to survive years of change.',
       },
     ],
   },
@@ -370,6 +370,10 @@ export const en = {
         question: 'What experience does Yassine Remmani have with AI integration?',
         answer: "AWS Bedrock and LLM APIs, including RAG-style retrieval flows, used where they earn their place rather than as a feature in themselves. SalonSync includes an AI booking assistant that books real, available slots. The academic background is a Master's in Computer Science and Artificial Intelligence.",
       },
+      {
+        question: 'Does Yassine Remmani have AWS and DevOps experience?',
+        answer: 'Yes, on the delivery side of his own work. At Auto Dealers Digital he containerises services with Docker and Docker Compose and deploys them to AWS (EC2, S3, RDS) through CI/CD pipelines with monitoring. SalonSync runs on Docker Compose with Nginx, a queue worker and a scheduler, deployed from GitHub Actions with PHPUnit, Larastan and Pint in CI.',
+      },
     ],
   },
   experiencePage: {
@@ -400,6 +404,17 @@ export const en = {
   projectsPage: {
     h1: 'Software Engineering Projects',
     intro: 'Production platforms I have built: SalonSync, a live SaaS for barbershops and salons; TravelOS for travel discovery; and multi-tenant automotive systems. Laravel, Spring Boot, Next.js, PostgreSQL, Redis and AI integrations.',
+    faqTitle: 'Questions about these projects',
+    faq: [
+      {
+        question: 'What projects has Yassine Remmani delivered?',
+        answer: 'SalonSync, a live multi-tenant SaaS for barbershops and salons (salonsync.ma) that he built end to end. At Auto Dealers Digital: the platform behind more than 4,000 automotive dealer websites, including inventory, CRM and Kafka event pipelines, and Facebook Marketplace auto-publishing used by around 500 dealerships. Also a multi-tenant classifieds backend with real-time search, and TravelOS, a travel discovery platform.',
+      },
+      {
+        question: 'Does Yassine Remmani build Laravel SaaS applications?',
+        answer: 'Yes. SalonSync is a Laravel SaaS in production: a Laravel REST API with Sanctum authentication and tenant isolation by global scope, a Next.js frontend in TypeScript, PostgreSQL, queued jobs, a scheduler and Reverb websockets, deployed with Docker Compose from GitHub Actions. It includes an AI booking assistant that books real, available slots.',
+      },
+    ],
   },
   caseStudy: {
     backToProjects: 'Back to Projects',
@@ -498,7 +513,7 @@ export const en = {
   laravelPage: {
     breadcrumbHome: 'Home',
     breadcrumbTitle: 'Laravel Development',
-    metaTitle: 'Senior Laravel Developer — Production APIs, Multi-Tenancy & Realtime',
+    metaTitle: 'Senior Laravel Developer: Multi-Tenant SaaS APIs',
     h1: 'Senior Laravel Developer: production APIs, multi-tenancy and realtime',
     subtitle: 'How I build Laravel backends that run a business: a service layer behind thin controllers, tenant isolation enforced by the database query rather than by discipline, queued work, and websockets that push a signal instead of data.',
     definition: 'A production Laravel application is one where the framework has stopped being the interesting part. The decisions that matter are where business logic lives, how a tenant is isolated, what happens off the request, and how the client learns something changed â and Laravel gives you a first-class answer to each.',
@@ -753,7 +768,6 @@ export const en = {
       { degree: "Master's Degree — Computer Science & Artificial Intelligence (Big Data)", institution: 'Ibn Tofail University' },
       { degree: "Professional Bachelor's Degree — Software Engineering", institution: 'EST Safi' },
       { degree: 'University Diploma of Technology (DUT) — Software Engineering', institution: 'EST Meknes' },
-      { degree: 'Baccalaureate — Life & Earth Sciences', institution: 'El Qods High School, Chemmaia' },
     ],
     projects: [
       {

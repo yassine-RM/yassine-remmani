@@ -20,8 +20,8 @@ export function graph(...nodes: Node[]) {
 }
 
 const personDescription: Record<Locale, string> = {
-  en: 'Yassine Remmani is a Senior Full-Stack Developer and software engineer based in Casablanca, Morocco, with 6+ years of experience building production web platforms with Java, Spring Boot, PHP, Laravel, React, Next.js, PostgreSQL, Kafka, Docker and AWS.',
-  fr: 'Yassine Remmani est développeur full-stack senior et ingénieur logiciel basé à Casablanca, au Maroc, avec plus de 6 ans d’expérience dans la conception de plateformes web en production avec Java, Spring Boot, PHP, Laravel, React, Next.js, PostgreSQL, Kafka, Docker et AWS.',
+  en: 'Yassine Remmani is a Senior Full-Stack Developer based in Casablanca, Morocco, with 6+ years of experience building production web platforms and SaaS products: PHP/Laravel and Java/Spring Boot backends, React and Next.js frontends, PostgreSQL, Redis, Kafka, Docker and AWS.',
+  fr: 'Yassine Remmani est développeur full-stack senior basé à Casablanca, au Maroc, avec plus de 6 ans d’expérience dans la conception de plateformes web et de produits SaaS en production : backends PHP/Laravel et Java/Spring Boot, frontends React et Next.js, PostgreSQL, Redis, Kafka, Docker et AWS.',
 }
 
 export function personNode(locale: Locale): Node {
