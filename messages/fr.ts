@@ -16,35 +16,35 @@ export const fr: Messages = {
   },
   seo: {
     home: {
-      title: 'Yassine Remmani — Développeur Full-Stack Senior & Ingénieur logiciel',
-      description: 'Yassine Remmani est développeur full-stack senior et ingénieur logiciel à Casablanca, au Maroc. Il conçoit des plateformes en production avec Java, Spring Boot, Laravel, Next.js et PostgreSQL.',
+      title: 'Yassine Remmani — Développeur Full-Stack & Laravel Senior',
+      description: 'Développeur full-stack senior à Casablanca, au Maroc : backends Laravel et Spring Boot, frontends Next.js, PostgreSQL, Docker et AWS. Plus de 6 ans en production.',
     },
     about: {
       title: 'À propos de Yassine Remmani — Développeur Full-Stack Senior',
-      description: 'À propos de Yassine Remmani : ingénieur logiciel à Casablanca avec plus de 6 ans d’expérience sur des APIs Spring Boot, des frontends Next.js, des pipelines Kafka et l’intégration de l’IA.',
+      description: 'À propos de Yassine Remmani : ingénieur logiciel à Casablanca, plus de 6 ans sur des backends Laravel et Spring Boot, des frontends Next.js et des SaaS multi-tenant.',
     },
     experience: {
       title: 'Yassine Remmani — Expérience en ingénierie logicielle et formation',
-      description: 'Expérience professionnelle de Yassine Remmani, développeur full-stack senior chez Auto Dealers Digital depuis 2019 : APIs Spring Boot, pipelines Kafka, outils Next.js, PostgreSQL et Docker.',
+      description: 'Expérience de Yassine Remmani, développeur full-stack senior chez Auto Dealers Digital depuis 2019 : APIs Spring Boot, pipelines Kafka, PostgreSQL, Next.js et Docker.',
     },
     projects: {
       title: 'Yassine Remmani — Projets et études de cas en ingénierie logicielle',
-      description: 'Études de cas de Yassine Remmani : SalonSync, un SaaS pour barbershops et salons ; TravelOS ; une plateforme automobile alimentant plus de 4 000 sites concessionnaires ; un backend multi-tenant.',
+      description: 'Études de cas de Yassine Remmani : SalonSync, un SaaS Laravel + Next.js en ligne ; une plateforme derrière 4 000+ sites concessionnaires ; un backend multi-tenant ; TravelOS.',
     },
     resume: {
       title: 'Yassine Remmani — CV Développeur Full-Stack Senior',
-      description: 'CV de Yassine Remmani, Développeur Full Stack Senior basé à Casablanca, spécialisé en Java, Spring Boot, React, Next.js, Docker, CI/CD, PostgreSQL et plateformes web scalables.',
+      description: 'CV de Yassine Remmani, développeur full-stack senior à Casablanca : Laravel, PHP, Java, Spring Boot, React, Next.js, PostgreSQL, Docker, AWS et CI/CD.',
     },
     skills: {
-      title: 'Yassine Remmani — Compétences techniques : Java, Spring Boot, Next.js & IA',
-      description: 'Compétences de Yassine Remmani : Java, Spring Boot, Kafka et APIs REST côté backend ; React, Next.js et TypeScript côté frontend ; PostgreSQL, Redis, Docker, AWS et intégration IA.',
+      title: 'Yassine Remmani — Compétences : Laravel, Spring Boot, Next.js & AWS',
+      description: 'Compétences de Yassine Remmani : backends PHP/Laravel et Java/Spring Boot, React et Next.js en TypeScript, PostgreSQL, Redis, Kafka, Docker, AWS et CI/CD.',
     },
     contact: {
       title: 'Contacter Yassine Remmani — Développeur Full-Stack Senior',
-      description: 'Contactez Yassine Remmani, développeur full-stack senior à Casablanca, au Maroc. Ouvert aux postes senior full-stack, backend et plateforme. Email, LinkedIn, GitHub.',
+      description: 'Contactez Yassine Remmani, développeur full-stack senior à Casablanca. Ouvert aux postes full-stack et backend en télétravail, et aux projets Laravel et SaaS.',
     },
     caseStudySuffix: 'Étude de cas par Yassine Remmani',
-    salonsyncTitle: 'SalonSync — Plateforme SaaS pour barbershops et salons | Yassine Remmani',
+    salonsyncTitle: 'SalonSync — SaaS pour barbershops et salons | Yassine Remmani',
     salonsyncDescription: 'SalonSync est une plateforme SaaS moderne pour barbershops et salons : réservations en ligne, rendez-vous, clients, file d’attente, notifications et gestion. Conçue par Yassine Remmani.',
   },
   hero: {
@@ -208,7 +208,7 @@ export const fr: Messages = {
       },
       {
         question: 'Yassine Remmani est-il disponible en télétravail ?',
-        answer: 'Oui. Basé à Casablanca, au Maroc, et ouvert aux postes en télétravail comme à la relocalisation. La recherche porte sur des postes senior full-stack autour de Spring Boot et Next.js, et sur les équipes qui intègrent réellement l’IA à leur produit.',
+        answer: 'Oui. Basé à Casablanca, au Maroc, il est ouvert au télétravail et à la relocalisation, ainsi qu’aux projets SaaS et backend pour des clients. La cible : des postes senior full-stack et backend, APIs Laravel ou Spring Boot, frontends Next.js et produits SaaS multi-tenant.',
       },
       {
         question: 'Combien d’années d’expérience a Yassine Remmani ?',
@@ -216,7 +216,7 @@ export const fr: Messages = {
       },
       {
         question: 'Quel type de poste Yassine Remmani recherche-t-il ?',
-        answer: 'Des postes senior full-stack, Spring Boot et Next.js en particulier, et des équipes qui intègrent l’IA à leur produit. L’intérêt porte sur les plateformes plutôt que sur des fonctionnalités isolées : conception système, multi-tenancy, workflows événementiels et le code qui doit durer.',
+        answer: 'Des postes senior full-stack et backend sur Laravel ou Spring Boot et Next.js, souvent en télétravail, ainsi que des projets SaaS et API pour des fondateurs techniques. L’intérêt porte sur les plateformes plutôt que sur des fonctionnalités isolées : conception système, multi-tenancy, workflows événementiels et le code qui doit durer.',
       },
     ],
   },
@@ -247,8 +247,8 @@ export const fr: Messages = {
       readingTime: '14 min',
     },
     'ai-tools-developer-productivity': {
-      title: "Des outils IA pour aider les developpeurs a construire plus vite et plus intelligemment",
-      excerpt: "Un guide pratique et oriente architecture sur l'usage des outils IA en developpement, tests, documentation et DevOps pour accelerer la livraison SaaS full-stack sans compromettre la qualite.",
+      title: "Des outils IA pour aider les développeurs à construire plus vite et plus intelligemment",
+      excerpt: "Un guide pratique et orienté architecture sur l'usage des outils IA en développement, tests, documentation et DevOps pour accélérer la livraison SaaS full-stack sans compromettre la qualité.",
       readingTime: '11 min',
     },
   },
@@ -371,6 +371,10 @@ export const fr: Messages = {
         question: 'Quelle expérience Yassine Remmani a-t-il en intégration d’IA ?',
         answer: 'AWS Bedrock et APIs LLM, y compris des flux de type RAG, utilisés là où ils apportent de la valeur plutôt que comme fonctionnalité en soi. SalonSync intègre un assistant de réservation IA qui réserve de vrais créneaux disponibles. Master en informatique et intelligence artificielle.',
       },
+      {
+        question: 'Yassine Remmani a-t-il de l’expérience AWS et DevOps ?',
+        answer: 'Oui, côté livraison de son propre travail. Chez Auto Dealers Digital, il containerise les services avec Docker et Docker Compose et les déploie sur AWS (EC2, S3, RDS) via des pipelines CI/CD avec monitoring. SalonSync tourne sur Docker Compose avec Nginx, un worker de file et un planificateur, déployé depuis GitHub Actions avec PHPUnit, Larastan et Pint en CI.',
+      },
     ],
   },
   experiencePage: {
@@ -401,6 +405,17 @@ export const fr: Messages = {
   projectsPage: {
     h1: 'Projets d’ingénierie logicielle',
     intro: 'Des plateformes en production que j’ai construites : SalonSync, un SaaS en ligne pour barbershops et salons ; TravelOS pour la découverte voyage ; et des systèmes automobiles multi-tenant. Laravel, Spring Boot, Next.js, PostgreSQL, Redis et intégrations IA.',
+    faqTitle: 'Questions sur ces projets',
+    faq: [
+      {
+        question: 'Quels projets Yassine Remmani a-t-il livrés ?',
+        answer: 'SalonSync, un SaaS multi-tenant en production pour barbershops et salons (salonsync.ma), qu’il a construit de bout en bout. Chez Auto Dealers Digital : la plateforme derrière plus de 4 000 sites de concessionnaires automobiles, avec inventaire, CRM et pipelines Kafka, et l’auto-publication Facebook Marketplace utilisée par environ 500 concessionnaires. Ainsi qu’un backend de petites annonces multi-tenant avec recherche temps réel, et TravelOS, une plateforme de découverte voyage.',
+      },
+      {
+        question: 'Yassine Remmani construit-il des applications SaaS avec Laravel ?',
+        answer: 'Oui. SalonSync est un SaaS Laravel en production : une API REST Laravel avec authentification Sanctum et isolation des tenants par global scope, un frontend Next.js en TypeScript, PostgreSQL, des jobs en file, un planificateur et des websockets Reverb, déployé avec Docker Compose depuis GitHub Actions. Il intègre un assistant de réservation IA qui réserve de vrais créneaux disponibles.',
+      },
+    ],
   },
   caseStudy: {
     backToProjects: 'Retour aux projets',
@@ -499,7 +514,7 @@ export const fr: Messages = {
   laravelPage: {
     breadcrumbHome: 'Accueil',
     breadcrumbTitle: 'Développement Laravel',
-    metaTitle: 'Développeur Laravel senior — APIs de production, multi-tenant et temps réel',
+    metaTitle: 'Développeur Laravel senior : APIs SaaS multi-tenant',
     h1: 'Développeur Laravel senior : APIs de production, multi-tenant et temps réel',
     subtitle: 'Comment je construis des backends Laravel qui font tourner une activité : une couche service derrière des contrôleurs minces, une isolation des tenants portée par la requête et non par la discipline, du travail en file, et des websockets qui poussent un signal plutôt que des données.',
     definition: 'Une application Laravel de production, c’est une application où le framework a cessé d’être le sujet intéressant. Ce qui compte, c’est où vit la logique métier, comment un tenant est isolé, ce qui se passe hors de la requête, et comment le client apprend qu’une chose a changé — et Laravel apporte une réponse de premier ordre à chacun de ces points.',
@@ -753,7 +768,6 @@ export const fr: Messages = {
       { degree: 'Master — Informatique & Intelligence Artificielle (Big Data)', institution: 'Université Ibn Tofail' },
       { degree: 'Licence professionnelle — Génie logiciel', institution: 'EST Safi' },
       { degree: 'DUT — Génie logiciel', institution: 'EST Meknès' },
-      { degree: 'Baccalauréat — Sciences de la vie et de la Terre', institution: 'Lycée El Qods, Chemmaia' },
     ],
     projects: [
       {

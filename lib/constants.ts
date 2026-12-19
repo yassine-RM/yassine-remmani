@@ -246,8 +246,4 @@ export const education: EducationItem[] = [
     degree: 'University Diploma of Technology (DUT) — Software Engineering',
     institution: 'EST Meknes',
   },
-  {
-    degree: 'Baccalaureate — Life & Earth Sciences',
-    institution: 'El Qods High School, Chemmaia',
-  },
 ]

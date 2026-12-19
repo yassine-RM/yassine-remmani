@@ -38,7 +38,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   // A locale that only falls back to the English body is a duplicate: canonicalize to the original.
   const isFallback = !available.includes(locale as Locale)
   return buildMetadata({
-    title: `${title} | Yassine Remmani`,
+    // Long article titles already fill the results snippet; the name suffix would only be cut off.
+    title: title.length > 45 ? title : `${title} | Yassine Remmani`,
     description,
     pathname,
     locale: locale as Locale,
