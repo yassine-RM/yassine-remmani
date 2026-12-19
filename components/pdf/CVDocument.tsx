@@ -122,18 +122,6 @@ const styles = StyleSheet.create({
     lineHeight: 1.5,
     marginBottom: 3,
   },
-  hobbiesSection: {
-    marginTop: 14,
-    paddingTop: 10,
-    borderTopWidth: 1,
-    borderTopColor: GRAY_500,
-  },
-  hobbyItem: {
-    fontSize: 7.5,
-    color: GRAY_700,
-    lineHeight: 1.5,
-    marginBottom: 2,
-  },
   main: {
     flex: 1,
     paddingLeft: 18,
@@ -294,12 +282,6 @@ export function CVDocument({ locale, photoUrl }: CVDocumentProps) {
               <Text style={styles.sidebarSectionTitle}>{cv.skillLabels.languages}</Text>
               {cv.languages.map((lang, i) => (
                 <Text key={i} style={styles.languageItem}>{lang}</Text>
-              ))}
-            </View>
-            <View style={styles.hobbiesSection}>
-              <Text style={styles.sidebarSectionTitle}>{cv.skillLabels.hobbies}</Text>
-              {cv.hobbies.map((hobby, i) => (
-                <Text key={i} style={styles.hobbyItem}>{hobby}</Text>
               ))}
             </View>
           </View>
